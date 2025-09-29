@@ -5,7 +5,7 @@ CXXFLAGS    := -Wall -Wextra -Werror -std=c++98 -MMD -MP
 CPPFLAGS    := -I.
 LDFLAGS     :=
 
-SRCS        := main.cpp Serializer.cpp
+SRCS        := main.cpp Serializer.cpp Data.cpp
 OBJS        := $(SRCS:.cpp=.o)
 DEPS        := $(OBJS:.o=.d)
 

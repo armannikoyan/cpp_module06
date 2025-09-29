@@ -6,11 +6,12 @@
 /*   By: anikoyan <anikoyan@student.42yerevan.am>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/29 22:00:04 by anikoyan          #+#    #+#             */
-/*   Updated: 2025/09/29 22:01:52 by anikoyan         ###   ########.fr       */
+/*   Updated: 2025/09/29 22:10:51 by anikoyan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Serializer.hpp"
+#include "Data.hpp"
 #include <iostream>
 #include <cassert>
 
